@@ -1,0 +1,11 @@
+﻿# Tested with Python 3.14.10 on Windows 11 x64 (CPU only); versions installed during development.
+PyMuPDF==2.1
+numpy==2.5.4
+rank-bm25==0.2.2
+sentence-transformers==6.2.0
+transformers==5.22.1
+torch==2.15.0
+requests==2.34.2
+gradio==6.31.0
+psutil==7.2.2
+# The notebooks also call a local Ollama server (https://ollama.com) for answer generation.
